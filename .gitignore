@@ -1,0 +1,21 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.exe
+*.dll
+*.obj
+*.log
+bin/
+obj/
+
+# Packages
+packages/
+
+# Windows
+Thumbs.db
+*.tmp
+*.log
+
+# Mac
+.DS_Store
